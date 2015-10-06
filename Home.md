@@ -1,7 +1,9 @@
 
 Welcome to the zrep wiki!
 
-Huh. I have a wiki. never noticed :)
+zrep, is a "ZFS based replication (and failover) utility".
+
+It runs on just about any OS that supports ZFS.
 
 The main documentation for zrep is at:
 
