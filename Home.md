@@ -13,3 +13,5 @@ If any zrep users would potentially like to write some personal tricks or unusua
 
 
 If there's a problem with access or something... if github wont lets you send me a message, you can contact me through my address in the license file, in the code.
+
+Also.... we now have [Discussions](https://github.com/bolthole/zrep/discussions)!
