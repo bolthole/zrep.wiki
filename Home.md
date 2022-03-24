@@ -7,7 +7,7 @@ It runs on just about any OS that supports ZFS.
 
 The main documentation for zrep is at:
 
-http://www.bolthole.com/solaris/zrep/zrep.documentation.html
+http://www.bolthole.com/zrep/zrep.documentation.html
 
 If any zrep users would potentially like to write some personal tricks or unusual uses for zrep that they think other users might find useful... you could try writing a wiki page here I think :)
 
